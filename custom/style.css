@@ -1,0 +1,11 @@
+@charset "utf-8";
+
+.Demacia {
+    color: #EDDD53;
+    color: linear-gradient(
+        150deg, 
+        rgba(237, 221, 83, 1) 0%, 
+        rgba(255, 240, 214, 1) 51%, 
+        rgba(237, 221, 83, 1) 96%
+        );
+}
